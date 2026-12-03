@@ -19,7 +19,7 @@ public sealed class TokensPins
             .Replace("\r\n", "\n");
 
     [Fact]
-    public void TheRamp_CarriesTheFourDocumentedSteps()
+    public void TheRamp_CarriesTheSixDocumentedSteps()
     {
         var source = TokensThemes;
 
@@ -29,6 +29,8 @@ public sealed class TokensPins
                      ("BodyFontSize", "13"),
                      ("SubtitleStrongFontSize", "14"),
                      ("TitleFontSize", "16"),
+                     ("HeadlineFontSize", "20"),
+                     ("DisplayFontSize", "24"),
                  })
         {
             source.Should().Contain(

@@ -352,11 +352,14 @@ public sealed class StylePins
             "Margin\" Value=\"{DynamicResource InsetS}\"",
             "the scaffold's padding grammar rides the spacing scale, not a hand literal");
         source.Should().Contain(
-            "FontSize\" Value=\"{DynamicResource SubtitleStrongFontSize}\"",
-            "the title rides the ramp's SubtitleStrong step, not a hand literal");
+            "FontSize\" Value=\"{DynamicResource BodyFontSize}\"",
+            "the title rides the ramp's body step, not a hand literal");
         source.Should().Contain(
-            "FontWeight\" Value=\"Bold\"",
-            "the head titles read emphasized");
+            "FontWeight\" Value=\"Medium\"",
+            "the head titles read as a quiet label, not a bold banner");
+        source.Should().Contain(
+            "Foreground\" Value=\"{DynamicResource TextSecondary}\"",
+            "the title yields the primary ink to the data it labels");
     }
 
     [Fact]

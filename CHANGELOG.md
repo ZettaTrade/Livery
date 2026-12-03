@@ -3,6 +3,16 @@
 All notable changes to the Livery package are documented here.
 Versions are the published NuGet versions.
 
+## [0.1.18] - 2026-12-03
+
+- The type ramp gains its display pair (T-269): `HeadlineFontSize` 20 and
+  `DisplayFontSize` 24 sit above the 16 title step, so a last price, a PnL
+  figure or a headline stat can outrank the labels around it. The existing
+  four steps and the implicit 12 default stay unchanged.
+- The panel header's title treatment drops to BodyFontSize 13, medium
+  weight and secondary ink: a panel caption now labels the data instead of
+  competing with it.
+
 ## [0.1.17] - 2026-11-14
 
 - The framed chip fills the derived SurfacePlate instead of SurfaceHigh
