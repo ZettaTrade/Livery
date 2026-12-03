@@ -3,18 +3,23 @@
 
     <!--
     The type tokens (T-155): the ramp the host views set their text by.
-    Four steps only — Caption 11 / Body 13 / SubtitleStrong 14 / Title 16 —
-    and the platform default (Avalonia's TextElement default of 12) is the
-    implicit control-text step the ramp documents but does not republish:
-    an unset FontSize IS 12, so the host views carry no 12 literal at all.
-    These are static design constants (a theme switch retints colors, it
-    never resizes type), so consumers read them with StaticResource.
+    Six steps — Caption 11 / Body 13 / SubtitleStrong 14 / Title 16 /
+    Headline 20 / Display 24 — and the platform default (Avalonia's
+    TextElement default of 12) is the implicit control-text step the ramp
+    documents but does not republish: an unset FontSize IS 12, so the host
+    views carry no 12 literal at all. Headline and Display (T-269) carry
+    the numbers that must outrank labels: a section's headline stat at 20,
+    the last price and PnL at 24. These are static design constants (a
+    theme switch retints colors, it never resizes type), so consumers read
+    them with StaticResource.
     -->
 
     <x:Double x:Key="CaptionFontSize">11</x:Double>
     <x:Double x:Key="BodyFontSize">13</x:Double>
     <x:Double x:Key="SubtitleStrongFontSize">14</x:Double>
     <x:Double x:Key="TitleFontSize">16</x:Double>
+    <x:Double x:Key="HeadlineFontSize">20</x:Double>
+    <x:Double x:Key="DisplayFontSize">24</x:Double>
 
     <!--
     The spacing scale (T-155): 4 / 8 / 12 / 16 / 24. Two shapes of the same
