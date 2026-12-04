@@ -14,7 +14,8 @@ permissions:
   contents: read
 
 jobs:
-  build:
+  gate:
+    name: gate
     runs-on: ubuntu-latest
     steps:
       - name: Check out
