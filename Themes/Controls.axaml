@@ -592,8 +592,9 @@
         <Setter Property="Margin" Value="{DynamicResource InsetS}" />
     </Style>
     <Style Selector="DockPanel.panel-header > TextBlock, TextBlock.panel-title">
-        <Setter Property="FontWeight" Value="Bold" />
-        <Setter Property="FontSize" Value="{DynamicResource SubtitleStrongFontSize}" />
+        <Setter Property="FontWeight" Value="Medium" />
+        <Setter Property="FontSize" Value="{DynamicResource BodyFontSize}" />
+        <Setter Property="Foreground" Value="{DynamicResource TextSecondary}" />
         <Setter Property="VerticalAlignment" Value="Center" />
     </Style>
 </Styles>
